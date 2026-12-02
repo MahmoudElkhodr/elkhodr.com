@@ -47,6 +47,8 @@ for (const item of [...catalogue.articles, ...catalogue.coverage]) {
     if (!Number.isInteger(ph.width) || !Number.isInteger(ph.height)) throw new Error(`${item.id}: ${key}.width and ${key}.height must be integers`);
     if (ph.href !== undefined && !/^https:\/\//.test(ph.href)) throw new Error(`${item.id}: ${key}.href must be HTTPS`);
   }
+  if (item.printNote !== undefined && (typeof item.printNote !== 'string' || item.printNote.length > 80 || item.url)) throw new Error(`${item.id}: printNote must be a short string and is only for items without a url`);
+  if (!item.body && !item.url && !item.printNote && !item.broadcastId) throw new Error(`${item.id}: needs a url or a printNote`);
   if (item.linkLabel !== undefined && (typeof item.linkLabel !== 'string' || item.linkLabel.length > 60)) throw new Error(`${item.id}: invalid linkLabel`);
   if (item.longSummary !== undefined) {
     const words = item.longSummary.trim().split(/\s+/).length;
@@ -98,11 +100,13 @@ const relatedLinks = item => (item.related || []).map(link => /^https:/.test(lin
   : `<a class="text-link" href="${escape(link.url)}">${escape(link.label)} <span aria-hidden="true">→</span></a>`).join('');
 const primaryLink = item => item.body
   ? `<a class="text-link" href="${localUrl(item)}">Read the article <span aria-hidden="true">→</span></a>`
+  : !item.url && item.printNote ? `<span class="hub-print-note">${escape(item.printNote)}</span>`
   : external(item.url, item.linkLabel || (item.kind === 'research' ? 'Read the paper' : `Read at ${shortPublisher(item)}`), 'text-link');
 const kicker = item => item.kind === 'research' ? `Peer-reviewed paper · ${item.publisher}` : catalogue.articles.includes(item) ? originLabel(item) : item.publisher;
 const originalTitle = item => item.originalTitle ? `<span class="hub-orig" lang="${escape(item.originalTitle.lang)}" dir="${escape(item.originalTitle.dir || 'ltr')}">${escape(item.originalTitle.text)}</span>` : '';
 const itemTitle = item => (item.body
   ? `<a href="${localUrl(item)}">${escape(item.title)}</a>`
+  : !item.url && item.printNote ? escape(item.title)
   : `<a href="${escape(item.url)}" target="_blank" rel="noopener noreferrer">${escape(item.title)}<span class="sr-only"> (opens in a new tab)</span></a>`) + originalTitle(item);
 const ownSite = item => item.origin === 'site';
 const dateText = item => item.dateLabel === 'Date not stated' || ownSite(item) ? '' : escape(item.dateLabel);

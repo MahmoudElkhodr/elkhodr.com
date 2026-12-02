@@ -320,3 +320,4 @@
 .hub-iv-more{margin:6px 0 0;padding-top:14px;text-align:right}
 .hub-iv-more a.ft-btn,.hub-iv-more a.ft-btn:hover{display:inline-block;color:#fff;text-decoration:none;font-weight:600}
 @media(max-width:760px){.hub-iv-more a.ft-btn{display:block;text-align:center}}
+.hub-print-note{font-size:.88rem;color:var(--mut);font-weight:500}
