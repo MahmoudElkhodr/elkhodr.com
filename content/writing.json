@@ -184,11 +184,23 @@
         "credit": "Print edition: Sunday Herald Sun, 29 November 2026, page 5",
         "width": 1100,
         "height": 466,
-        "href": "https://www.heraldsun.com.au/business/technology/shadow-home-affairs-minister-andrew-hastie-warns-government-must-do-more-to-prepare-aussies-for-cyber-threat/news-story/8e6fd59aeb99f8f698f7615323fbbc21"
+        "href": "clippings/sunday-herald-sun-cyber-drills-2026/"
       },
       "interview": true,
       "url": "https://www.heraldsun.com.au/business/technology/shadow-home-affairs-minister-andrew-hastie-warns-government-must-do-more-to-prepare-aussies-for-cyber-threat/news-story/8e6fd59aeb99f8f698f7615323fbbc21",
-      "linkLabel": "Read online (subscription required)"
+      "clipping": {
+        "src": "assets/coverage/herald-sun-online-excerpt-2026-11-29.jpg",
+        "width": 1000,
+        "height": 1079,
+        "alt": "Excerpt of the Herald Sun online article by Eilidh Sproul-Mellis and Remy Varga, 29 November 2026, showing the headline and the paragraphs quoting Mahmoud Elkhodr of CQUniversity on dependence on email, cloud and payment services",
+        "credit": "Online edition: Herald Sun, 29 November 2026 (excerpt)",
+        "printSrc": "assets/coverage/sunday-herald-sun-2026-11-29.jpg",
+        "printWidth": 1100,
+        "printHeight": 466,
+        "printAlt": "The Sunday Herald Sun page 5 article headlined Push for cyber attack drills",
+        "printCredit": "Print edition: Sunday Herald Sun, 29 November 2026, page 5",
+        "note": "An excerpt of the online article, reproduced for reference. The full article is published by the Herald Sun."
+      }
     },
     {
       "id": "al-jazeera-net-outages-2026",

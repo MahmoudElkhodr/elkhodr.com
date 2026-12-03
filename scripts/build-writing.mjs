@@ -45,10 +45,14 @@ for (const item of [...catalogue.articles, ...catalogue.coverage]) {
     if (typeof ph.alt !== 'string' || ph.alt.length < 10 || ph.alt.length > 200) throw new Error(`${item.id}: ${key}.alt must be 10 to 200 characters`);
     if (typeof ph.credit !== 'string' || !ph.credit.trim() || ph.credit.length > 120) throw new Error(`${item.id}: ${key}.credit is required (120 characters at most)`);
     if (!Number.isInteger(ph.width) || !Number.isInteger(ph.height)) throw new Error(`${item.id}: ${key}.width and ${key}.height must be integers`);
-    if (ph.href !== undefined && !/^https:\/\//.test(ph.href)) throw new Error(`${item.id}: ${key}.href must be HTTPS`);
+    if (ph.href !== undefined && !/^https:\/\//.test(ph.href) && !/^clippings\/[a-z0-9-]+\/$/.test(ph.href)) throw new Error(`${item.id}: ${key}.href must be HTTPS or a clippings page`);
   }
   if (item.printNote !== undefined && (typeof item.printNote !== 'string' || item.printNote.length > 80 || item.url)) throw new Error(`${item.id}: printNote must be a short string and is only for items without a url`);
   if (!item.body && !item.url && !item.printNote && !item.broadcastId) throw new Error(`${item.id}: needs a url or a printNote`);
+  if (item.clipping !== undefined) {
+    const cl = item.clipping;
+    if (!cl || typeof cl.src !== 'string' || !/^assets\/coverage\/[\w.-]+\.(jpg|png|webp)$/.test(cl.src) || !fs.existsSync(path.join(root, cl.src)) || !Number.isInteger(cl.width) || !Number.isInteger(cl.height) || typeof cl.alt !== 'string' || cl.alt.length < 10 || typeof cl.credit !== 'string' || !cl.credit.trim() || !item.url) throw new Error(`${item.id}: clipping needs an existing assets/coverage image, dimensions, alt, credit and the original url`);
+  }
   if (item.linkLabel !== undefined && (typeof item.linkLabel !== 'string' || item.linkLabel.length > 60)) throw new Error(`${item.id}: invalid linkLabel`);
   if (item.longSummary !== undefined) {
     const words = item.longSummary.trim().split(/\s+/).length;
@@ -100,12 +104,14 @@ const relatedLinks = item => (item.related || []).map(link => /^https:/.test(lin
   : `<a class="text-link" href="${escape(link.url)}">${escape(link.label)} <span aria-hidden="true">→</span></a>`).join('');
 const primaryLink = item => item.body
   ? `<a class="text-link" href="${localUrl(item)}">Read the article <span aria-hidden="true">→</span></a>`
+  : item.clipping ? `<a class="text-link" href="clippings/${escape(item.id)}/">View the clipping <span aria-hidden="true">\u2192</span></a>`
   : !item.url && item.printNote ? `<span class="hub-print-note">${escape(item.printNote)}</span>`
   : external(item.url, item.linkLabel || (item.kind === 'research' ? 'Read the paper' : `Read at ${shortPublisher(item)}`), 'text-link');
 const kicker = item => item.kind === 'research' ? `Peer-reviewed paper · ${item.publisher}` : catalogue.articles.includes(item) ? originLabel(item) : item.publisher;
 const originalTitle = item => item.originalTitle ? `<span class="hub-orig" lang="${escape(item.originalTitle.lang)}" dir="${escape(item.originalTitle.dir || 'ltr')}">${escape(item.originalTitle.text)}</span>` : '';
 const itemTitle = item => (item.body
   ? `<a href="${localUrl(item)}">${escape(item.title)}</a>`
+  : item.clipping ? `<a href="clippings/${escape(item.id)}/">${escape(item.title)}</a>`
   : !item.url && item.printNote ? escape(item.title)
   : `<a href="${escape(item.url)}" target="_blank" rel="noopener noreferrer">${escape(item.title)}<span class="sr-only"> (opens in a new tab)</span></a>`) + originalTitle(item);
 const ownSite = item => item.origin === 'site';
@@ -218,6 +224,14 @@ ${printEntries ? `<section class="iv-block" aria-labelledby="iv-print"><h2 class
 <aside class="writing-contact w"><p>Available for comment on cybersecurity, privacy, technology outages and AI in education.</p><div class="writing-contact-links"><a class="text-link" href="contact.html">Get in touch <span aria-hidden="true">→</span></a><a class="text-link" href="media.html">All writing and coverage <span aria-hidden="true">→</span></a></div></aside>
 </main>`;
 outputs.set('interviews.html', renderPage({TITLE:'Interviews | Dr Mahmoud Elkhodr',DESCRIPTION:'Radio, television and print interviews with Dr Mahmoud Elkhodr on cybersecurity, major technology outages and AI in education.',CANONICAL:`${site}/interviews.html`,OG_TYPE:'website',ROOT:'',HEAD:jsonLd({'@context':'https://schema.org','@type':'CollectionPage',name:'Interviews',url:`${site}/interviews.html`}),BODY_CLASS:'writing-hub',CONTENT:interviewsBody}));
+
+// Internal clipping pages for paywalled coverage: an excerpt image with a link to the original.
+for (const item of coverage.filter(x=>x.clipping)) {
+  const cl = item.clipping;
+  const content = `<main id="main"><article class="longform"><header class="article-header w"><a class="back-link" href="../../interviews.html"><span aria-hidden="true">\u2190</span> Interviews</a><div class="article-kicker"><span class="topic-label">${escape(item.publisher)}</span></div><h1>${escape(item.title)}</h1><p class="article-deck">${escape(item.dateLabel)}</p></header>
+<div class="w clipping-body"><figure class="clipping-fig"><img src="../../${escape(cl.src)}" alt="${escape(cl.alt)}" width="${cl.width}" height="${cl.height}" decoding="async"><figcaption>${escape(cl.credit)}</figcaption></figure>${cl.printSrc ? `<figure class="clipping-fig clipping-print"><img src="../../${escape(cl.printSrc)}" alt="${escape(cl.printAlt || 'Print edition clipping')}" width="${cl.printWidth}" height="${cl.printHeight}" loading="lazy" decoding="async"><figcaption>${escape(cl.printCredit)}</figcaption></figure>` : ''}<p class="clipping-note">${escape(cl.note || 'An excerpt reproduced for reference.')} ${external(item.url, 'Read the original article (subscription required)', 'text-link')}</p></div></article></main>`;
+  outputs.set(`clippings/${item.id}/index.html`, renderPage({TITLE:escape(item.title+' | Dr Mahmoud Elkhodr'),DESCRIPTION:escape(item.summary),CANONICAL:`${site}/clippings/${item.id}/`,OG_TYPE:'article',ROOT:'../../',BODY_CLASS:'article-page',HEAD:'<meta name="robots" content="noindex">',CONTENT:content}));
+}
 
 // Deliberately small Markdown surface: paragraphs, ## headings, links and emphasis.
 // Raw HTML is escaped; protocols and heading identifiers are validated.
