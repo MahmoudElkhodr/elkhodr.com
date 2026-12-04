@@ -179,7 +179,15 @@
           "url": "sage.html"
         }
       ],
-      "featuredLead": true
+      "featuredLead": true,
+      "screenshot": {
+        "src": "assets/coverage/the-campus-ai-research-2026-12-04.jpg",
+        "alt": "Times Higher Education Campus article headed Drawing the line between AI that supports research and AI that produces knowledge, by Mahmoud Elkhodr and Ergun Gide of Central Queensland University",
+        "credit": "Times Higher Education Campus, 4 December 2026",
+        "width": 1100,
+        "height": 541,
+        "href": "https://www.timeshighereducation.com/campus/drawing-line-between-ai-supports-research-and-ai-produces-knowledge"
+      }
     },
     {
       "id": "sunday-herald-sun-cyber-drills-2026",
