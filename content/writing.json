@@ -161,6 +161,30 @@
   ],
   "coverage": [
     {
+      "id": "sbs-news-encryption-2026",
+      "title": "We all rely on a digital lock built decades ago. Its future is suddenly in focus",
+      "publisher": "SBS News · Expert commentary",
+      "url": "https://www.sbs.com.au/news/article/ai-encryption-claims-quantum-computing-explained/l4o22s44y",
+      "summary": "SBS News quoted my view that, although no publicly verified evidence shows encryption has been broken, a joint call by eight major companies for faster security upgrades suggests the concern is more than hype.",
+      "dateLabel": "5 December 2026",
+      "sortDate": "2026-12-05",
+      "pinned": true,
+      "featured": true,
+      "featuredLead": true,
+      "longSummary": "In a national feature by Nigel Gladstone, SBS News examines claims that AI has cracked the encryption that protects data across the internet, and asks whether the warnings are hype or a reason to act. I am quoted as saying that no publicly verified evidence shows encryption has been broken, but that the fact that eight major companies collectively called for accelerated security upgrades suggests the matter is more than hype. I point to the Australian Signals Directorate recommendation to transition to post-quantum cryptography by the end of 2030, and I argue that Australia should build on its existing partnerships with leading AI companies, such as OpenAI and Anthropic, to secure access to advanced AI models before their public release. That access, I explain, would allow Australian cybersecurity authorities to assess emerging threats and to test the defences of critical infrastructure before such capabilities become widely available.",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "screenshot": {
+        "src": "assets/coverage/sbs-news-encryption-2026-12-05.jpg",
+        "alt": "Screenshot of the SBS News article showing the paragraph that quotes Dr Mahmoud Elkhodr, cybersecurity researcher and senior lecturer at CQUniversity, on whether encryption has been broken",
+        "credit": "Screenshot: SBS News, 5 December 2026 (opens the article)",
+        "width": 1100,
+        "height": 185,
+        "href": "https://www.sbs.com.au/news/article/ai-encryption-claims-quantum-computing-explained/l4o22s44y"
+      }
+    },
+    {
       "id": "al-jazeera-net-encryption-2026",
       "title": "AI companies warn of risks threatening encryption: why should Arabs be concerned?",
       "originalTitle": {
@@ -208,7 +232,6 @@
           "url": "sage.html"
         }
       ],
-      "featuredLead": true,
       "screenshot": {
         "src": "assets/coverage/the-campus-ai-research-2026-12-04.jpg",
         "alt": "Times Higher Education Campus article headed Drawing the line between AI that supports research and AI that produces knowledge, by Mahmoud Elkhodr and Ergun Gide of Central Queensland University",
