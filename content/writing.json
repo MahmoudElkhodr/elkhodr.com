@@ -161,6 +161,35 @@
   ],
   "coverage": [
     {
+      "id": "al-jazeera-net-encryption-2026",
+      "title": "AI companies warn of risks threatening encryption: why should Arabs be concerned?",
+      "originalTitle": {
+        "text": "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟",
+        "lang": "ar",
+        "dir": "rtl"
+      },
+      "publisher": "Al Jazeera Net · Arabic-language feature",
+      "url": "https://aja.ws/rgqubf",
+      "summary": "Al Jazeera Net (in Arabic) carried my exclusive comments on why the warning from the major AI companies about encryption matters to the Arab world, and how prepared Arab states are for post-quantum cryptography.",
+      "dateLabel": "3 December 2026",
+      "sortDate": "2026-12-03",
+      "pinned": true,
+      "longSummary": "Al Jazeera Net, in an Arabic-language feature headlined “AI companies warn of risks threatening encryption: why should Arabs be concerned?”, reports the joint warning from major technology companies about AI and advanced encryption standards, and builds its explanation of what it means for the Arab world on statements I gave exclusively to the outlet. The article describes the differing readiness of Arab states, citing the national programme launched by the United Arab Emirates to move to quantum-resistant encryption and Qatar’s use of quantum physics to protect communications. It relays the central question I raise about whether Arab states are prepared to adjust their strategies and update their systems in light of recent AI discoveries, and my emphasis on encryption and data protection in the Gulf, where economies increasingly rest on digital infrastructure in industrial systems, oil and gas, banking and government services. It closes with my advice that Gulf states learn from the experience of other countries, avoid over-reliance on a single, fixed encryption technology, and coordinate regionally to develop quantum-resistant frameworks. The article introduces me as an academic in cybersecurity at CQUniversity in Australia.",
+      "topics": [
+        "Cybersecurity",
+        "Internet & society"
+      ],
+      "screenshot": {
+        "src": "assets/coverage/al-jazeera-encryption-2026-12-04.jpg",
+        "alt": "Screenshot of the Al Jazeera Net article in Arabic headlined AI companies warn of risks threatening encryption, dated 3 December 2026, in the Technology and Artificial Intelligence sections",
+        "credit": "Screenshot: Al Jazeera Net, captured 4 December 2026 (opens the article)",
+        "width": 1100,
+        "height": 551,
+        "href": "https://aja.ws/rgqubf"
+      },
+      "interview": true
+    },
+    {
       "id": "the-ai-research-line-2026",
       "title": "Drawing the line between AI that supports research and AI that produces knowledge",
       "publisher": "Times Higher Education — THE Campus",

@@ -35,6 +35,7 @@ for (const item of [...catalogue.articles, ...catalogue.coverage]) {
   if (!Array.isArray(item.topics) || !item.topics.length) throw new Error(`${item.id}: topics required`);
   if (item.kind !== undefined && item.kind !== 'research') throw new Error(`${item.id}: unknown kind`);
   if (item.firstPublished !== undefined && (typeof item.firstPublished !== 'string' || item.firstPublished.length > 120)) throw new Error(`${item.id}: invalid firstPublished`);
+  if (item.pinned !== undefined && item.pinned !== true) throw new Error(`${item.id}: pinned must be true when present`);
   if (item.featuredLead !== undefined && (item.featuredLead !== true || item.featured !== true)) throw new Error(`${item.id}: featuredLead must be true and only on a featured item`);
   if (item.featured !== undefined && (item.featured !== true || !/^https:\/\//.test(item.url || ''))) throw new Error(`${item.id}: featured must be true and the item needs an HTTPS url`);
   if (item.alsoLabel !== undefined && (typeof item.alsoLabel !== 'string' || item.alsoLabel.length > 80)) throw new Error(`${item.id}: invalid alsoLabel`);
@@ -143,7 +144,7 @@ const bandMarkup = `<section class="hub-band" aria-labelledby="broadcasts-title"
 // Within each year, articles hosted on elkhodr.com follow the externally published items and show no date,
 // so independent coverage leads the page and the lead story is never an own-site article.
 const listed = [...articles, ...coverage].filter(item => !item.broadcastId).toSorted((a,b)=>
-  b.sortDate.slice(0,4).localeCompare(a.sortDate.slice(0,4)) || Number(ownSite(a)) - Number(ownSite(b)) || b.sortDate.localeCompare(a.sortDate));
+  b.sortDate.slice(0,4).localeCompare(a.sortDate.slice(0,4)) || Number(ownSite(a)) - Number(ownSite(b)) || Number(b.pinned === true) - Number(a.pinned === true) || b.sortDate.localeCompare(a.sortDate));
 const [lead, ...afterLead] = listed;
 // A photo-led item published within a week of the lead is shown beneath it ("also latest"), which keeps the left column
 // level with the "Selected recent contributions" box. It is then omitted from the year list so it does not appear twice.
