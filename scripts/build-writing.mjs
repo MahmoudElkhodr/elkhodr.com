@@ -35,6 +35,7 @@ for (const item of [...catalogue.articles, ...catalogue.coverage]) {
   if (!Array.isArray(item.topics) || !item.topics.length) throw new Error(`${item.id}: topics required`);
   if (item.kind !== undefined && item.kind !== 'research') throw new Error(`${item.id}: unknown kind`);
   if (item.firstPublished !== undefined && (typeof item.firstPublished !== 'string' || item.firstPublished.length > 120)) throw new Error(`${item.id}: invalid firstPublished`);
+  if (item.featuredLead !== undefined && (item.featuredLead !== true || item.featured !== true)) throw new Error(`${item.id}: featuredLead must be true and only on a featured item`);
   if (item.featured !== undefined && (item.featured !== true || !/^https:\/\//.test(item.url || ''))) throw new Error(`${item.id}: featured must be true and the item needs an HTTPS url`);
   if (item.alsoLabel !== undefined && (typeof item.alsoLabel !== 'string' || item.alsoLabel.length > 80)) throw new Error(`${item.id}: invalid alsoLabel`);
   if (item.keepInArchive !== undefined && item.keepInArchive !== true) throw new Error(`${item.id}: keepInArchive must be true`);
@@ -159,9 +160,11 @@ const alsoCard = also => {
 const alsoMarkup = alsoItems.map(alsoCard).join('');
 // "Selected recent contributions": a curated, newest-first list of editorial venues, opened in a new tab beside the lead.
 const featuredMarkup = (() => {
-  const picks = listed.filter(item => item.featured).slice(0, 6);
+  const all = listed.filter(item => item.featured);
+  const hasLead = all.length > 0 && all[0].featuredLead === true;
+  const picks = all.slice(0, hasLead ? 5 : 6);
   if (!picks.length) return '';
-  return `<aside class="hub-featured" aria-labelledby="featured-title"><h2 id="featured-title">Selected recent contributions</h2><ul>${picks.map(item => `<li><a href="${escape(item.url)}" target="_blank" rel="noopener noreferrer"><span class="hub-featured-venue">${escape(item.publisher.split(/ [\u2014\u00b7] /)[0])}</span><span class="hub-featured-title">${escape(item.title)}</span><span class="hub-featured-date">${escape(item.dateLabel)} <span aria-hidden="true">\u2197</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>`).join('')}</ul></aside>`;
+  return `<aside class="hub-featured${hasLead ? ' has-lead' : ''}" aria-labelledby="featured-title"><h2 id="featured-title">Selected recent contributions</h2><ul>${picks.map((item, i) => `<li${hasLead && i === 0 ? ' class="hub-pick-lead"' : ''}><a href="${escape(item.url)}" target="_blank" rel="noopener noreferrer"><span class="hub-featured-venue">${hasLead && i === 0 ? '<span class="hub-new">New</span>' : ''}${escape(item.publisher.split(/ [\u2014\u00b7] /)[0])}</span><span class="hub-featured-title">${escape(item.title)}</span><span class="hub-featured-date">${escape(item.dateLabel)} <span aria-hidden="true">\u2197</span></span><span class="sr-only"> (opens in a new tab)</span></a></li>`).join('')}</ul></aside>`;
 })();
 // Compact "Interviews" card shown beside the selected contributions when a featured story is present.
 const ivCardMarkup = (() => {

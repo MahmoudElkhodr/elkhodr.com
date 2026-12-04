@@ -329,3 +329,31 @@
 .clipping-fig figcaption{margin-top:8px;font-size:.78rem;color:var(--mut)}
 .clipping-print img{max-width:560px}
 .clipping-note{font-size:.88rem;color:var(--mut);line-height:1.55}
+
+/* Highlighted newest pick */
+.hub-picks .hub-featured.has-lead li.hub-pick-lead{grid-column:span 2;padding-right:22px}
+.has-lead .hub-pick-lead .hub-featured-title{font-size:1.28rem;line-height:1.3;-webkit-line-clamp:3;margin:5px 0 6px}
+.hub-new{display:inline-block;margin-right:8px;padding:1px 7px;border-radius:999px;background:var(--acc);color:#fff;font-size:.62rem;letter-spacing:.08em;vertical-align:1px}
+.hub-picks .hub-featured.has-lead li{border-top:0!important;border-right:0!important}
+.hub-picks .hub-featured.has-lead li:nth-child(n+3){border-top:1px solid var(--bdr)!important}
+.hub-picks .hub-featured.has-lead li:nth-child(1),.hub-picks .hub-featured.has-lead li:nth-child(3),.hub-picks .hub-featured.has-lead li:nth-child(4){border-right:1px solid var(--bdr)!important}
+.hub-picks .hub-featured.has-lead li:nth-child(2){padding-left:18px;padding-right:0}
+.hub-picks .hub-featured.has-lead li:nth-child(3){padding-left:0;padding-right:18px}
+.hub-picks .hub-featured.has-lead li:nth-child(4){padding-left:18px;padding-right:18px}
+.hub-picks .hub-featured.has-lead li:nth-child(5){padding-left:18px;padding-right:0}
+@media(max-width:1000px){
+ .hub-picks .hub-featured.has-lead li{border-right:0!important;border-top:1px solid var(--bdr)!important;padding:0 14px!important}
+ .hub-picks .hub-featured.has-lead li:nth-child(1){border-top:0!important;padding-left:0!important}
+ .hub-picks .hub-featured.has-lead li:nth-child(odd):not(:first-child){padding-left:0!important}
+ .hub-picks .hub-featured.has-lead li:nth-child(even){padding-right:0!important}
+}
+@media(max-width:760px){
+ .hub-picks .hub-featured.has-lead li.hub-pick-lead{grid-column:auto}
+ .hub-picks .hub-featured.has-lead li{padding:0!important}
+ .hub-picks .hub-featured.has-lead li:nth-child(1){border-top:0!important}
+}
+@media(max-width:1000px){.hub-picks .hub-featured.has-lead li:nth-child(n){border-right:0!important}}
+@media(min-width:761px) and (max-width:1000px){
+ .hub-picks .hub-featured.has-lead li:nth-child(even){padding-left:0!important;padding-right:14px!important}
+ .hub-picks .hub-featured.has-lead li:nth-child(odd):not(:first-child){padding-left:14px!important;padding-right:0!important}
+}

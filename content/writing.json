@@ -161,6 +161,27 @@
   ],
   "coverage": [
     {
+      "id": "the-ai-research-line-2026",
+      "title": "Drawing the line between AI that supports research and AI that produces knowledge",
+      "publisher": "Times Higher Education — THE Campus",
+      "url": "https://www.timeshighereducation.com/campus/drawing-line-between-ai-supports-research-and-ai-produces-knowledge",
+      "dateLabel": "4 December 2026",
+      "sortDate": "2026-12-04",
+      "featured": true,
+      "summary": "Co-authored with Ergun Gide, this article asks how universities can still certify that a research graduate can work independently when AI can perform much of the research process.",
+      "topics": [
+        "AI & education"
+      ],
+      "longSummary": "Co-authored with Professor Ergun Gide for Times Higher Education Campus, this piece addresses a question facing every university that awards research degrees: when AI can perform much of the work, what does the degree certify? We introduce SAGE-R, an extension of the SAGE framework that separates uses of AI that support research from uses that shape the research itself, and that requires candidates to lead and verify the latter. We argue that logs of AI use are easy to fabricate and reveal little about learning. We recommend instead that AI boundaries be agreed early with supervisors, and that a short defend discussion at existing milestones be used to confirm that candidates own their reasoning. Research integrity, we conclude, depends on developing capable and responsible researchers rather than on more intensive monitoring.",
+      "related": [
+        {
+          "label": "SAGE overview",
+          "url": "sage.html"
+        }
+      ],
+      "featuredLead": true
+    },
+    {
       "id": "sunday-herald-sun-cyber-drills-2026",
       "title": "Push for cyber attack drills",
       "publisher": "Sunday Herald Sun · Expert interview",
