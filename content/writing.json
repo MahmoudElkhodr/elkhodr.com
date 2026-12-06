@@ -199,6 +199,11 @@
       "sortDate": "2026-12-05",
       "pinned": true,
       "interview": true,
+      "ivCard": {
+        "type": "News",
+        "title": "AI, encryption and Australia’s cybersecurity preparedness",
+        "position": 2
+      },
       "featured": true,
       "featuredLead": true,
       "longSummary": "In a national feature by Nigel Gladstone, SBS News examines claims that AI has cracked the encryption that protects data across the internet, and asks whether the warnings are hype or a reason to act. I am quoted as saying that no publicly verified evidence shows encryption has been broken, but that the fact that eight major companies collectively called for accelerated security upgrades suggests the matter is more than hype. I point to the Australian Signals Directorate recommendation to transition to post-quantum cryptography by the end of 2030, and I argue that Australia should build on its existing partnerships with leading AI companies, such as OpenAI and Anthropic, to secure access to advanced AI models before their public release. That access, I explain, would allow Australian cybersecurity authorities to assess emerging threats and to test the defences of critical infrastructure before such capabilities become widely available.",
@@ -242,6 +247,67 @@
         "href": "https://aja.ws/rgqubf"
       },
       "interview": true
+    },
+    {
+      "id": "conversation-ai-cryptography-2026",
+      "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be-298001",
+      "summary": "I examine Anthropic’s theoretical cryptographic discoveries and argue for systems that can accommodate changes to cryptographic standards without wholesale infrastructure replacement.",
+      "dateLabel": "December 2026",
+      "sortDate": "2026-12-02",
+      "longSummary": "I examine Anthropic’s theoretical cryptographic discoveries, compare international approaches to post-quantum migration, and argue for systems that can accommodate changes to cryptographic standards without wholesale infrastructure replacement. My recommendations were also quoted by technology journalist David Braue in Information Age, the Australian Computer Society’s technology news publication, on 3 December 2026.",
+      "coverage": [
+        {
+          "url": "https://au.news.yahoo.com/anthropic-ai-poked-holes-global-011826249.html",
+          "label": "Yahoo News Australia · republication"
+        },
+        {
+          "url": "https://techxplore.com/news/2026-12-anthropic-ai-holes-global-cybersecurity.html",
+          "label": "Tech Xplore · republication"
+        },
+        {
+          "url": "https://stuff.co.za/2026/12/02/anthropics-ai-poked-new-holes-global-cyber-security/",
+          "label": "Stuff (South Africa) · republication"
+        },
+        {
+          "url": "https://menafn.com/1112051830/Anthropics-AI-Has-Poked-New-Holes-In-Global-Cyber-Security-How-Worried-Should-We-Be",
+          "label": "MENAFN (Middle East and North Africa) · republication"
+        },
+        {
+          "url": "https://eveningreport.nz/2026/12/02/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be/",
+          "label": "Evening Report (New Zealand) · republication"
+        },
+        {
+          "url": "https://www.inkl.com/news/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be",
+          "label": "inkl · republication"
+        },
+        {
+          "url": "https://www.cqu.edu.au/news/1328572/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be",
+          "label": "CQUniversity News · republication"
+        },
+        {
+          "url": "https://idm.net.au/article/0015919-anthropic-s-ai-has-poked-new-holes-global-cyber-security-how-worried",
+          "label": "Information & Data Manager (IDM, Australia) · republication, 4 December 2026"
+        },
+        {
+          "url": "https://newspaceeconomy.ca/2026/12/02/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be/",
+          "label": "New Space Economy (Canada) · republication, 2 December 2026"
+        },
+        {
+          "url": "https://quantumdisciple.com/news/n-2026-12-02-anthropic-ai-finds-theoretical-flaw-in-post-quantum-cybersec",
+          "label": "The Quantum Disciple · attributed summary, 2 December 2026"
+        }
+      ],
+      "topics": [
+        "Cybersecurity"
+      ],
+      "related": [
+        {
+          "label": "Quoted in Information Age (ACS)",
+          "url": "https://ia.acs.org.au/article/2026/did-anthropic-s-ai-really-just-break-data-encryption-.html"
+        }
+      ]
     },
     {
       "id": "the-ai-research-line-2026",
@@ -1463,6 +1529,14 @@
       }
     ],
     "also": "Also reported by Euronews, Yle, VnExpress, Il Messaggero and To Vima.",
-    "buttonLabel": "Read the full story"
+    "buttonLabel": "Read the full story",
+    "secondary": {
+      "kicker": "Featured story 2",
+      "dateLabel": "December 2026",
+      "title": "AI, encryption and Australia’s cybersecurity preparedness",
+      "href": "case-studies/ai-encryption-2026/",
+      "summary": "Original analysis in The Conversation, national commentary in SBS News, exclusive regional analysis in Al Jazeera Net, and related national security and professional media coverage.",
+      "buttonLabel": "Read the full story"
+    }
   }
 }

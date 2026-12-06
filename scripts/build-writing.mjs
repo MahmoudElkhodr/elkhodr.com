@@ -169,7 +169,14 @@ const featuredMarkup = (() => {
 })();
 // Compact "Interviews" card shown beside the selected contributions when a featured story is present.
 const ivCardMarkup = (() => {
-  const rows = broadcasts.slice(0, 3).map(b => `<li><a href="interviews.html#broadcast-${escape(b.id)}"><span class="hub-iv-type">${b.type === 'audio' ? 'Radio' : 'TV'}</span><span class="hub-iv-body"><span class="hub-iv-venue">${escape(b.publisher)}<span class="hub-iv-date"> \u00b7 ${escape(b.dateLabel.replace(/ 20\d\d$/, ''))}</span></span><span class="hub-iv-title">${escape(b.title)}</span></span></a></li>`).join('');
+  const rowList = broadcasts.slice(0, 3).map(b => `<li><a href="interviews.html#broadcast-${escape(b.id)}"><span class="hub-iv-type">${b.type === 'audio' ? 'Radio' : 'TV'}</span><span class="hub-iv-body"><span class="hub-iv-venue">${escape(b.publisher)}<span class="hub-iv-date"> \u00b7 ${escape(b.dateLabel.replace(/ 20\d\d$/, ''))}</span></span><span class="hub-iv-title">${escape(b.title)}</span></span></a></li>`);
+  // A coverage item with "ivCard" {type, title, position} is slotted into the card at that 1-based position.
+  for (const item of listed.filter(x => x.ivCard).sort((a, b) => a.ivCard.position - b.ivCard.position)) {
+    const c = item.ivCard;
+    if (!c.type || !c.title || !Number.isInteger(c.position) || c.position < 1 || c.position > 4) throw new Error(`${item.id}: ivCard needs type, title and position 1 to 4`);
+    rowList.splice(c.position - 1, 0, `<li><a href="#media-${escape(item.id)}"><span class="hub-iv-type">${escape(c.type)}</span><span class="hub-iv-body"><span class="hub-iv-venue">${escape(item.publisher.split(/ [\u2014\u00b7] /)[0])}<span class="hub-iv-date"> \u00b7 ${escape(item.dateLabel.replace(/ 20\d\d$/, ''))}</span></span><span class="hub-iv-title">${escape(c.title)}</span></span></a></li>`);
+  }
+  const rows = rowList.join('');
   return `<aside class="hub-iv" aria-labelledby="hub-iv-title"><h2 id="hub-iv-title">Interviews</h2><ul>${rows}</ul><p class="hub-iv-more"><a class="ft-btn" href="interviews.html">All interviews <span aria-hidden="true">\u2192</span></a></p></aside>`;
 })();
 // Optional featured story (content/writing.json "featuredStory"): a full-width card above the archive that
@@ -187,6 +194,14 @@ if (story) {
   }
 }
 const storyMarkup = !story ? '' : `<section class="ft" aria-labelledby="ft-title"><span class="hub-kicker"><b>${escape(story.kicker)}</b> \u00b7 ${escape(story.dateLabel)}</span><h2 id="ft-title"><a href="${escape(story.href)}">${escape(story.title)}</a></h2><p class="ft-lead">${story.summary}</p><ul class="ft-shots${story.tiles.length === 4 ? ' ft-shots-4' : ''}">${story.tiles.map(t => `<li><a class="ft-shot${t.focus === 'right' ? ' ft-focus-right' : ''}" href="${escape(story.href + '#' + t.anchor)}"><img src="${escape(t.image)}" width="${t.width}" height="${t.height}" alt="${escape(t.alt)}" decoding="async"><span class="ft-cap"><b>${escape(t.outlet)}</b>${escape(t.place)}</span></a></li>`).join('')}</ul><div class="ft-foot">${story.also ? `<p class="ft-also">${escape(story.also)}</p>` : ''}<a class="ft-btn" href="${escape(story.href)}">${escape(story.buttonLabel)} <span aria-hidden="true">\u2192</span></a></div></section>`;
+// Optional second featured story (featuredStory.secondary): a slim card directly under the flagship story.
+const sec = story && story.secondary;
+if (sec) {
+  for (const k of ['kicker','dateLabel','title','href','summary','buttonLabel']) if (!sec[k]) throw new Error(`featuredStory.secondary: missing ${k}`);
+  if (!/^case-studies\/[a-z0-9-]+\/$/.test(sec.href)) throw new Error('featuredStory.secondary: href must be a case-studies/<slug>/ path');
+  if (!fs.existsSync(path.join(root, sec.href, 'index.html'))) throw new Error('featuredStory.secondary: target page does not exist');
+}
+const secondaryMarkup = !sec ? '' : `<article class="ft" aria-labelledby="story2-title" style="margin-top:8px"><span class="hub-kicker"><b>${escape(sec.kicker)}</b> \u00b7 ${escape(sec.dateLabel)}</span><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-top:5px"><div style="flex:1 1 460px;min-width:0"><h3 id="story2-title" style="font-family:var(--hd);font-size:1.12rem;font-weight:500;line-height:1.4;margin:0 0 4px"><a href="${escape(sec.href)}" style="color:var(--txt);text-decoration:none">${escape(sec.title)}</a></h3><p style="font-size:.84rem;color:var(--mut);line-height:1.55;margin:0">${escape(sec.summary)}</p></div><a class="ft-btn" href="${escape(sec.href)}">${escape(sec.buttonLabel)} <span aria-hidden="true">\u2192</span></a></div></article>`;
 let stream = '';
 let lastYear = null;
 let placed = false;
@@ -210,7 +225,7 @@ const yearPills = yearsShown.length > 2
 const yearStrip = `<nav class="hub-years" aria-label="Jump to a year"><span class="hub-years-label">Jump to</span>${yearPills.map(p => `<a href="#year-${p.to}">${p.label}</a>`).join('')}<a class="hub-years-extra" href="#broadcasts-title">Interviews</a></nav>`;
 const hub = `<main id="main">
 <header class="writing-intro w"><h1>Writing &amp; Media</h1><p>Articles, commentary and interviews on cybersecurity, privacy, blockchain and AI in education.</p><p class="hub-enquiries">Journalists and editors: <a href="contact.html">Media enquiries</a></p></header>
-<div class="hub w">${storyMarkup}<div class="hub-top${story ? ' hub-top-feat' : ''}">${story ? '' : `<div class="hub-main">${leadMarkup(lead)}${alsoMarkup}</div>`}${story ? `<div class="hub-picks">${featuredMarkup}${ivCardMarkup}</div>` : featuredMarkup}</div>${yearStrip}${stream}</div>
+<div class="hub w">${storyMarkup}${secondaryMarkup}<div class="hub-top${story ? ' hub-top-feat' : ''}">${story ? '' : `<div class="hub-main">${leadMarkup(lead)}${alsoMarkup}</div>`}${story ? `<div class="hub-picks">${featuredMarkup}${ivCardMarkup}</div>` : featuredMarkup}</div>${yearStrip}${stream}</div>
 <aside class="writing-contact w"><p>Looking for an expert perspective on technology, security or AI in education?</p><div class="writing-contact-links"><a class="text-link" href="contact.html">Get in touch <span aria-hidden="true">→</span></a><a class="text-link" href="feed.xml">RSS feed <span aria-hidden="true">↗</span></a></div></aside>
 </main>`;
 outputs.set('media.html', renderPage({TITLE:'Writing &amp; Media | Dr Mahmoud Elkhodr',DESCRIPTION:'Articles, explainers and commentary by Dr Mahmoud Elkhodr on cybersecurity, privacy, blockchain and AI in education, plus interviews and media coverage.',CANONICAL:`${site}/media.html`,OG_TYPE:'website',ROOT:'',HEAD:jsonLd({'@context':'https://schema.org','@type':'CollectionPage',name:'Writing & Media',url:`${site}/media.html`,mainEntity:{'@type':'ItemList',itemListElement:articles.map((item,i)=>({'@type':'ListItem',position:i+1,name:item.title,url:absoluteUrl(item)}))}}),BODY_CLASS:'writing-hub',CONTENT:hub}));
