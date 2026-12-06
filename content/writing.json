@@ -161,6 +161,27 @@
   ],
   "coverage": [
     {
+      "id": "al-jazeera-net-post-quantum-arab-states-2026",
+      "title": "The Arab states and post-quantum cryptography: where do we stand amid the storm of risks?",
+      "originalTitle": {
+        "text": "الدول العربية والتشفير ما بعد الكمي.. أين نقف وسط عاصفة المخاطر؟",
+        "lang": "ar",
+        "dir": "rtl"
+      },
+      "publisher": "Al Jazeera Net · Arabic-language feature",
+      "url": "https://www.aljazeera.net/tech/2026/12/6/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D9%81%D9%8A%D8%B1-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%83%D9%85%D9%8A",
+      "summary": "Al Jazeera Net (in Arabic) published a second feature built on my comments, comparing post-quantum initiatives across the Gulf and the wider Arab world and carrying my call for systems that allow the locks to be changed without rebuilding the whole house.",
+      "dateLabel": "6 December 2026",
+      "sortDate": "2026-12-06",
+      "pinned": true,
+      "interview": true,
+      "longSummary": "Al Jazeera Net, in an Arabic-language feature headlined “The Arab states and post-quantum cryptography: where do we stand amid the storm of risks?”, follows its earlier report on the warnings from American technology companies and the National Security Agency about AI and encryption, and examines how Arab states are preparing. I told the outlet that Abu Dhabi’s initiative also focuses on secure local encryption technologies, that Qatar’s quantum-secure communications link protects the network itself whatever data travels across it, that a similar partnership in Bahrain upgrades government encryption, and that Saudi Arabia and Jordan have concentrated on finance and banking. The article reports my view that several Arab states still lack announced national roadmaps, which exposes them to AI-enhanced cyberattacks, and that attacks on critical digital infrastructure are especially dangerous for economies built on oil and gas, banking and government services. It relays my advice to learn from other countries, avoid reliance on a single encryption technology and adopt a regional framework. It closes with my remark that the task is to build systems able to adapt to AI-driven scientific discoveries, and with its headline quotation: “We must build systems that allow us to change the locks without having to rebuild the whole house.”",
+      "topics": [
+        "Cybersecurity",
+        "Internet & society"
+      ]
+    },
+    {
       "id": "sbs-news-encryption-2026",
       "title": "We all rely on a digital lock built decades ago. Its future is suddenly in focus",
       "publisher": "SBS News · Expert interview",
