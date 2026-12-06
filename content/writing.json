@@ -179,7 +179,15 @@
       "topics": [
         "Cybersecurity",
         "Internet & society"
-      ]
+      ],
+      "screenshot": {
+        "src": "assets/coverage/al-jazeera-post-quantum-2026-12-06.jpg",
+        "alt": "Screenshot of the Al Jazeera Net article in Arabic headlined The Arab states and post-quantum cryptography, dated 6 December 2026, in the Technology section",
+        "credit": "Screenshot: Al Jazeera Net, captured 6 December 2026 (opens the article)",
+        "width": 1100,
+        "height": 500,
+        "href": "https://www.aljazeera.net/tech/2026/12/6/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D9%81%D9%8A%D8%B1-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%83%D9%85%D9%8A"
+      }
     },
     {
       "id": "sbs-news-encryption-2026",
