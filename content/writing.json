@@ -161,6 +161,20 @@
   ],
   "coverage": [
     {
+      "id": "dailyai-nadella-cyber-asymmetry-2026",
+      "title": "Nadella says AI is handing cyber attackers the upper hand",
+      "publisher": "DailyAI · Expert commentary",
+      "url": "https://dailyai.com/2026/12/nadella-ai-cyber-attackers-new-physics/",
+      "summary": "Expert commentary on the growing speed imbalance between AI-enabled cyber attackers and organisational cyber defences.",
+      "dateLabel": "21 December 2026",
+      "sortDate": "2026-12-21",
+      "longSummary": "In this DailyAI report by Sam Jeans, I discuss Microsoft CEO Satya Nadella’s warning that AI is shifting the balance of cybersecurity towards attackers. I explain how attackers can operate at machine speed while defenders face human approvals, patch testing, legacy infrastructure and business continuity requirements. Earlier access to advanced AI models may help defenders, but organisations also need to redesign how they detect, contain and remediate threats.",
+      "topics": [
+        "Cybersecurity",
+        "Artificial intelligence"
+      ]
+    },
+    {
       "id": "al-jazeera-net-post-quantum-arab-states-2026",
       "title": "The Arab states and post-quantum cryptography: where do we stand amid the storm of risks?",
       "originalTitle": {
