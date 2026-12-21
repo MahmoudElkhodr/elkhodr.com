@@ -111,3 +111,4 @@ html[lang=ar]{--hd:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;--b
 .aai #g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 44px;padding:30px 0}.aai #g .wide{grid-column:1/-1}
 @media(max-width:900px){.aai .toc4,.aai .ks{grid-template-columns:repeat(2,minmax(0,1fr))}.aai #g,.aai .lay{grid-template-columns:minmax(0,1fr)}.aai .lay{gap:24px}.aai .toc{position:static;border-bottom:1px solid var(--bdr);padding-bottom:14px}.L-both .aai .row{grid-template-columns:minmax(0,1fr);gap:0}}
 @media print{nav#mn,.aai .bar,.aai .toc,.aai .btn,.aai .filters,footer .fl{display:none!important}.aai .lay,.aai #g{display:block;padding:0}.aai .intro{padding-top:0}.aai article p,.aai .doc p{font-size:11pt}.aai h2{break-after:avoid}@page{margin:18mm 15mm}}
+.aai .intro p.draft,.aai article p.draft{font-size:.92rem;line-height:1.5;font-weight:600;color:var(--acc);margin:0 0 8px}.L-both .aai .intro .draft.en{display:none!important}
