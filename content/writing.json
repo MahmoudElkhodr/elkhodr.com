@@ -197,6 +197,44 @@
       ]
     },
     {
+      "id": "madar-al-saa-jordan-quantum-2026",
+      "title": "Jordan prepares for Q-Day, with the banking sector at the forefront",
+      "originalTitle": {
+        "text": "الأردن يستعد لمواجهة اليوم الكمومي.. والقطاع المصرفي في مقدمة الأولويات",
+        "lang": "ar",
+        "dir": "rtl"
+      },
+      "publisher": "Madar Al Saa (Jordan) · Arabic-language coverage",
+      "url": "https://www.alsaa.news/article/659153/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85",
+      "summary": "Jordanian coverage of post-quantum cryptography and regional cybersecurity preparedness.",
+      "dateLabel": "7 December 2026",
+      "sortDate": "2026-12-07",
+      "longSummary": "Jordanian news outlet Madar Al Saa (مدار الساعة) cites my recommendations on prioritising post-quantum cryptography, developing national transition roadmaps and coordinating across Arab states. Drawing on a Turkish report, it also discusses my analogy of designing systems that allow their digital locks to be replaced without rebuilding the entire infrastructure.",
+      "topics": [
+        "Cybersecurity",
+        "Internet & society"
+      ]
+    },
+    {
+      "id": "daily-ummah-turkey-post-quantum-2026",
+      "title": "How prepared are Arab countries for post-quantum cryptography?",
+      "originalTitle": {
+        "text": "Arap ülkelerinde kuantum sonrası şifreleme hazırlığı ne durumda?",
+        "lang": "tr",
+        "dir": "ltr"
+      },
+      "publisher": "Daily Ummah (Türkiye) · Turkish-language coverage",
+      "url": "https://dailyummah.com/arap-ulkelerinde-kuantum-sonrasi-sifreleme-hazirligi-ne-durumda/",
+      "summary": "Turkish-language coverage of my analysis of post-quantum cryptography in Arab countries.",
+      "dateLabel": "7 December 2026",
+      "sortDate": "2026-12-07",
+      "longSummary": "Daily Ummah reports my assessment of the particular risks facing digitally connected economies in the Middle East and Gulf, the need for national transition roadmaps and the importance of regional coordination and flexible cryptographic infrastructure. This is secondary coverage of my commentary on Arab countries’ post-quantum readiness.",
+      "topics": [
+        "Cybersecurity",
+        "Internet & society"
+      ]
+    },
+    {
       "id": "al-jazeera-net-post-quantum-arab-states-2026",
       "title": "The Arab states and post-quantum cryptography: where do we stand amid the storm of risks?",
       "originalTitle": {
@@ -253,6 +291,53 @@
         "width": 1100,
         "height": 185,
         "href": "https://www.sbs.com.au/news/article/ai-encryption-claims-quantum-computing-explained/l4o22s44y"
+      }
+    },
+    {
+      "id": "rasat-haber-turkey-encryption-2026",
+      "title": "AI giants issue cybersecurity and encryption warning",
+      "originalTitle": {
+        "text": "Yapay zeka devlerinden siber güvenlik ve şifreleme uyarısı",
+        "lang": "tr",
+        "dir": "ltr"
+      },
+      "publisher": "Rasat Haber (Türkiye) · Turkish-language coverage",
+      "url": "https://www.rasathaber.com/yapay-zeka-devlerinden-siber-guvenlik-ve-sifreleme-uyarisi/",
+      "summary": "Turkish-language report citing my assessment of encryption risks in the Arab world and Gulf.",
+      "dateLabel": "4 December 2026",
+      "sortDate": "2026-12-04",
+      "longSummary": "Rasat Haber cites my comments on emerging threats to encryption standards and the readiness of Arab and Gulf countries to adapt their digital security infrastructure. The report also discusses the importance of avoiding reliance on one fixed cryptographic technology and learning from regional initiatives. This is secondary coverage, not a separate interview.",
+      "topics": [
+        "Cybersecurity",
+        "Artificial intelligence"
+      ]
+    },
+    {
+      "id": "the-ai-research-line-2026",
+      "title": "Drawing the line between AI that supports research and AI that produces knowledge",
+      "publisher": "Times Higher Education — THE Campus",
+      "url": "https://www.timeshighereducation.com/campus/drawing-line-between-ai-supports-research-and-ai-produces-knowledge",
+      "dateLabel": "4 December 2026",
+      "sortDate": "2026-12-04",
+      "featured": true,
+      "summary": "Co-authored with Ergun Gide, this article asks how universities can still certify that a research graduate can work independently when AI can perform much of the research process.",
+      "topics": [
+        "AI & education"
+      ],
+      "longSummary": "Co-authored with Professor Ergun Gide for Times Higher Education Campus, this piece addresses a question facing every university that awards research degrees: when AI can perform much of the work, what does the degree certify? We introduce SAGE-R, an extension of the SAGE framework that separates uses of AI that support research from uses that shape the research itself, and that requires candidates to lead and verify the latter. We argue that logs of AI use are easy to fabricate and reveal little about learning. We recommend instead that AI boundaries be agreed early with supervisors, and that a short defend discussion at existing milestones be used to confirm that candidates own their reasoning. Research integrity, we conclude, depends on developing capable and responsible researchers rather than on more intensive monitoring.",
+      "related": [
+        {
+          "label": "SAGE overview",
+          "url": "sage.html"
+        }
+      ],
+      "screenshot": {
+        "src": "assets/coverage/the-campus-ai-research-2026-12-04.jpg",
+        "alt": "Times Higher Education Campus article headed Drawing the line between AI that supports research and AI that produces knowledge, by Mahmoud Elkhodr and Ergun Gide of Central Queensland University",
+        "credit": "Times Higher Education Campus, 4 December 2026",
+        "width": 1100,
+        "height": 541,
+        "href": "https://www.timeshighereducation.com/campus/drawing-line-between-ai-supports-research-and-ai-produces-knowledge"
       }
     },
     {
@@ -344,34 +429,6 @@
           "url": "https://ia.acs.org.au/article/2026/did-anthropic-s-ai-really-just-break-data-encryption-.html"
         }
       ]
-    },
-    {
-      "id": "the-ai-research-line-2026",
-      "title": "Drawing the line between AI that supports research and AI that produces knowledge",
-      "publisher": "Times Higher Education — THE Campus",
-      "url": "https://www.timeshighereducation.com/campus/drawing-line-between-ai-supports-research-and-ai-produces-knowledge",
-      "dateLabel": "4 December 2026",
-      "sortDate": "2026-12-04",
-      "featured": true,
-      "summary": "Co-authored with Ergun Gide, this article asks how universities can still certify that a research graduate can work independently when AI can perform much of the research process.",
-      "topics": [
-        "AI & education"
-      ],
-      "longSummary": "Co-authored with Professor Ergun Gide for Times Higher Education Campus, this piece addresses a question facing every university that awards research degrees: when AI can perform much of the work, what does the degree certify? We introduce SAGE-R, an extension of the SAGE framework that separates uses of AI that support research from uses that shape the research itself, and that requires candidates to lead and verify the latter. We argue that logs of AI use are easy to fabricate and reveal little about learning. We recommend instead that AI boundaries be agreed early with supervisors, and that a short defend discussion at existing milestones be used to confirm that candidates own their reasoning. Research integrity, we conclude, depends on developing capable and responsible researchers rather than on more intensive monitoring.",
-      "related": [
-        {
-          "label": "SAGE overview",
-          "url": "sage.html"
-        }
-      ],
-      "screenshot": {
-        "src": "assets/coverage/the-campus-ai-research-2026-12-04.jpg",
-        "alt": "Times Higher Education Campus article headed Drawing the line between AI that supports research and AI that produces knowledge, by Mahmoud Elkhodr and Ergun Gide of Central Queensland University",
-        "credit": "Times Higher Education Campus, 4 December 2026",
-        "width": 1100,
-        "height": 541,
-        "href": "https://www.timeshighereducation.com/campus/drawing-line-between-ai-supports-research-and-ai-produces-knowledge"
-      }
     },
     {
       "id": "sunday-herald-sun-cyber-drills-2026",
