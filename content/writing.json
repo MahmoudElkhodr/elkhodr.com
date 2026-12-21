@@ -161,6 +161,28 @@
   ],
   "coverage": [
     {
+      "id": "dailyai-national-cabinet-cyber-taskforce-2026",
+      "title": "Guest op-ed: Five cyber decisions Australia’s leaders should make now",
+      "publisher": "DailyAI · Guest op-ed",
+      "url": "https://dailyai.com/2026/12/guest-op-ed-australia-national-cabinet-cyber-taskforce-elkhodr/",
+      "summary": "Five practical decisions for Australia’s National Cabinet to strengthen national cybersecurity resilience.",
+      "dateLabel": "21 December 2026",
+      "sortDate": "2026-12-21",
+      "longSummary": "In this guest op-ed for DailyAI, I set out five immediate decisions for Australia’s National Cabinet: establish an emergency national cyber taskforce, require major data holders to demonstrate safeguards against mass data extraction, establish a confidential risk register with clear accountability, map shared technology dependencies, and secure early access to advanced AI models for national cyber defence.",
+      "topics": [
+        "Cybersecurity",
+        "Artificial intelligence"
+      ],
+      "screenshot": {
+        "src": "assets/coverage/dailyai-national-cabinet-2026-12-21.jpg",
+        "alt": "DailyAI guest op-ed headline and introduction identifying cybersecurity researcher Dr Mahmoud Elkhodr, published 21 December 2026",
+        "credit": "Screenshot: DailyAI, 21 December 2026 (select to enlarge).",
+        "width": 1348,
+        "height": 926,
+        "href": "assets/coverage/dailyai-national-cabinet-2026-12-21.jpg"
+      }
+    },
+    {
       "id": "dailyai-nadella-cyber-asymmetry-2026",
       "title": "Nadella says AI is handing cyber attackers the upper hand",
       "publisher": "DailyAI · Expert commentary",
