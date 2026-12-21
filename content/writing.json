@@ -197,6 +197,20 @@
       ]
     },
     {
+      "id": "cqu-university-cybersecurity-data-breaches-2026",
+      "title": "Australian universities must act now to prevent the next major data breach",
+      "publisher": "CQUniversity News · Expert commentary",
+      "url": "https://www.cqu.edu.au/news/1330896/australian-universities-must-act-now-to-prevent-the-next-major-data-breach",
+      "summary": "Three urgent questions for vice-chancellors on bulk data extraction, detection and the protection of historical student records.",
+      "dateLabel": "20 December 2026",
+      "sortDate": "2026-12-20",
+      "longSummary": "In this original commentary for CQUniversity, I explain why the Woolworths breach should prompt universities to review their data protection controls before the summer break. I call on vice-chancellors to establish whether an attacker could download an entire student database, whether large-scale extraction would be detected and stopped, and whether decades-old student records could be securely archived or isolated. I argue that university leaders should require evidence that these protections work.",
+      "topics": [
+        "Cybersecurity",
+        "Higher education"
+      ]
+    },
+    {
       "id": "madar-al-saa-jordan-quantum-2026",
       "title": "Jordan prepares for Q-Day, with the banking sector at the forefront",
       "originalTitle": {
