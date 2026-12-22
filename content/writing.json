@@ -180,7 +180,17 @@
         "width": 1348,
         "height": 926,
         "href": "assets/coverage/dailyai-national-cabinet-2026-12-21.jpg"
-      }
+      },
+      "related": [
+        {
+          "label": "Spanish edition (DailyAI)",
+          "url": "https://dailyai.com/es/2026/12/guest-op-ed-australia-national-cabinet-cyber-taskforce-elkhodr/"
+        },
+        {
+          "label": "Dutch edition (DailyAI)",
+          "url": "https://dailyai.com/nl/2026/12/guest-op-ed-australia-national-cabinet-cyber-taskforce-elkhodr/"
+        }
+      ]
     },
     {
       "id": "dailyai-nadella-cyber-asymmetry-2026",
