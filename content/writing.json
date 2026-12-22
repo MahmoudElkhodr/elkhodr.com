@@ -211,6 +211,28 @@
       ]
     },
     {
+      "id": "courier-mail-woolworths-christmas-2026",
+      "title": "Christmas shop chaos: Will supermarkets run out of stock?",
+      "publisher": "The Courier-Mail · Expert commentary",
+      "url": "https://www.couriermail.com.au/business/economy/retail/christmas-shop-chaos-will-supermarkets-run-out-of-stock/news-story/3877d229d88b422fb83a21cd06ad97f8",
+      "summary": "Expert analysis of Woolworths’ recovery timeline, reputational risks and external technology dependencies amid Christmas supply disruption.",
+      "dateLabel": "18 December 2026",
+      "sortDate": "2026-12-18",
+      "longSummary": "In this explainer by Darren Chaitman, Rachel Wastell and Zoe Smith, The Courier-Mail examines how the Woolworths cyberattack disrupted inventory and distribution systems, forced a return to manual processes and placed pressure on competing supermarkets during the Christmas shopping period. I explain that the reputational damage of a further breach may justify a cautious recovery, potentially requiring substantial rebuilding of selected digital infrastructure. I also highlight Woolworths’ dependence on external technology providers, particularly Microsoft Azure and SAP, as a possible constraint on its recovery timeline. The article distinguishes supply-chain disruption from an underlying national food shortage.",
+      "topics": [
+        "Cybersecurity",
+        "Internet & society"
+      ],
+      "screenshot": {
+        "src": "assets/coverage/courier-mail-woolworths-christmas-2026-12-18.webp",
+        "alt": "The Courier-Mail article showing Dr Mahmoud El Khodr’s commentary on Woolworths’ cybersecurity recovery, reputational risk and technology dependencies",
+        "credit": "Screenshot: The Courier-Mail, 18 December 2026 (select to enlarge).",
+        "width": 1067,
+        "height": 1003,
+        "href": "assets/coverage/courier-mail-woolworths-christmas-2026-12-18.webp"
+      }
+    },
+    {
       "id": "madar-al-saa-jordan-quantum-2026",
       "title": "Jordan prepares for Q-Day, with the banking sector at the forefront",
       "originalTitle": {
