@@ -245,20 +245,28 @@
         "Cybersecurity"
       ],
       "screenshot": {
-        "src": "assets/coverage/courier-syndication-media-report-2026-12.webp",
-        "alt": "Media monitoring report clipping documenting The Courier-Mail syndication on 16 December 2026",
-        "width": 1072,
-        "height": 262,
-        "credit": "Media monitoring report excerpt: The Courier-Mail, 16 December 2026 (select to enlarge).",
-        "href": "assets/coverage/courier-syndication-media-report-2026-12.webp"
+        "src": "assets/coverage/courier-mail-woolworths-recovery-headline-2026-12-16.webp",
+        "alt": "The Courier-Mail article headline and byline, 16 December 2026",
+        "width": 1089,
+        "height": 215,
+        "credit": "Original article screenshot: The Courier-Mail, 16 December 2026 (select to enlarge).",
+        "href": "assets/coverage/courier-mail-woolworths-recovery-headline-2026-12-16.webp"
       },
       "related": [
+        {
+          "label": "The Courier-Mail — original commentary screenshot",
+          "url": "assets/coverage/courier-mail-woolworths-recovery-commentary-2026-12-16.webp"
+        },
         {
           "label": "The Mercury — media monitoring report excerpt",
           "url": "assets/coverage/mercury-syndication-media-report-2026-12.webp"
         }
       ],
       "coverage": [
+        {
+          "label": "The Courier-Mail — News Corp syndication (subscription may be required)",
+          "url": "https://www.couriermail.com.au/technology/online/woolworths-keeps-platforms-offline-amid-expert-fears-hackers-are-still-inside-network/news-story/36f42c96265b44d0081e8abd33da200d"
+        },
         {
           "label": "Herald Sun — News Corp syndication",
           "url": "https://www.heraldsun.com.au/technology/online/woolworths-keeps-platforms-offline-amid-expert-fears-hackers-are-still-inside-network/news-story/36f42c96265b44d0081e8abd33da200d"
