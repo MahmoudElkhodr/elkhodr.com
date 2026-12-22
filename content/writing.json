@@ -258,14 +258,26 @@
           "url": "assets/coverage/courier-mail-woolworths-recovery-commentary-2026-12-16.webp"
         },
         {
-          "label": "The Mercury — media monitoring report excerpt",
-          "url": "assets/coverage/mercury-syndication-media-report-2026-12.webp"
+          "label": "The Mercury — outlet identification screenshot",
+          "url": "assets/coverage/mercury-woolworths-recovery-outlet-2026-12-16.webp"
+        },
+        {
+          "label": "The Mercury — original headline screenshot",
+          "url": "assets/coverage/mercury-woolworths-recovery-headline-2026-12-16.webp"
+        },
+        {
+          "label": "The Mercury — original commentary screenshot",
+          "url": "assets/coverage/mercury-woolworths-recovery-commentary-2026-12-16.webp"
         }
       ],
       "coverage": [
         {
           "label": "The Courier-Mail — News Corp syndication (subscription may be required)",
           "url": "https://www.couriermail.com.au/technology/online/woolworths-keeps-platforms-offline-amid-expert-fears-hackers-are-still-inside-network/news-story/36f42c96265b44d0081e8abd33da200d"
+        },
+        {
+          "label": "The Mercury — News Corp syndication (subscription may be required)",
+          "url": "https://www.themercury.com.au/technology/online/woolworths-keeps-platforms-offline-amid-expert-fears-hackers-are-still-inside-network/news-story/36f42c96265b44d0081e8abd33da200d"
         },
         {
           "label": "Herald Sun — News Corp syndication",
