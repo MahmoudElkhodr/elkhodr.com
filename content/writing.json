@@ -233,6 +233,92 @@
       }
     },
     {
+      "id": "news-com-au-woolworths-cyber-recovery-2026",
+      "title": "Woolworths keeps platforms offline amid expert fears hackers are still inside network",
+      "publisher": "News.com.au · Expert commentary",
+      "url": "https://www.news.com.au/technology/online/hacking/woolworths-keeps-platforms-offline-amid-expert-fears-hackers-are-still-inside-network/news-story/36f42c96265b44d0081e8abd33da200d",
+      "summary": "Commentary on restoring trust in Woolworths’ systems and preventing mass database extraction.",
+      "dateLabel": "16 December 2026",
+      "sortDate": "2026-12-16",
+      "longSummary": "In this national news report by Heath Parkes-Hupton and Harrison Christian, I discuss the challenges of restoring trust in business-critical systems after a cyberattack, including the potential need to rebuild selected components, invalidate login sessions, replace digital certificates and application credentials, and re-establish trusted system connections. I also highlight the importance of data segmentation and controls against mass database extraction. The same report was also syndicated by The Courier-Mail and The Mercury on 16 December 2026, as documented in CQUniversity’s media monitoring report.",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "screenshot": {
+        "src": "assets/coverage/courier-syndication-media-report-2026-12.webp",
+        "alt": "Media monitoring report clipping documenting The Courier-Mail syndication on 16 December 2026",
+        "width": 1072,
+        "height": 262,
+        "credit": "Media monitoring report excerpt: The Courier-Mail, 16 December 2026 (select to enlarge).",
+        "href": "assets/coverage/courier-syndication-media-report-2026-12.webp"
+      },
+      "related": [
+        {
+          "label": "The Mercury — media monitoring report excerpt",
+          "url": "assets/coverage/mercury-syndication-media-report-2026-12.webp"
+        }
+      ],
+      "coverage": [
+        {
+          "label": "Herald Sun — News Corp syndication",
+          "url": "https://www.heraldsun.com.au/technology/online/woolworths-keeps-platforms-offline-amid-expert-fears-hackers-are-still-inside-network/news-story/36f42c96265b44d0081e8abd33da200d"
+        },
+        {
+          "label": "VCT News (看新聞) — Chinese-language republication",
+          "url": "https://vct.news/business/woolworths%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%8D%B1%E6%9C%BA%E6%8C%81%E7%BB%AD"
+        }
+      ]
+    },
+    {
+      "id": "cyber-daily-national-preparedness-2026",
+      "title": "Australia must prepare for next generation of cyber threats, academic warns",
+      "publisher": "Cyber Daily · Expert commentary",
+      "url": "https://www.cyberdaily.au/security/14579-australia-must-prepare-for-next-generation-of-cyber-threats-academic-warns",
+      "summary": "David Hollingworth reports my recommendations on data minimisation, bulk extraction safeguards and national cybersecurity preparedness.",
+      "dateLabel": "14 December 2026",
+      "sortDate": "2026-12-14",
+      "longSummary": "In a dedicated report by David Hollingworth following CQUniversity’s media release, Cyber Daily covers my recommendations to reduce unnecessary customer data retention, urgently patch and investigate vulnerable systems, and restrict bulk database exports and outbound connections. The article also reports my proposal for an emergency federal cybersecurity taskforce to require major organisations to demonstrate their data protection measures under Australian Privacy Principle 11.",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "screenshot": {
+        "src": "assets/coverage/cyber-daily-media-report-2026-12.webp",
+        "alt": "Media monitoring report clipping documenting Cyber Daily coverage on 14 December 2026",
+        "width": 1072,
+        "height": 206,
+        "credit": "Media monitoring report excerpt: Cyber Daily, 14 December 2026 (select to enlarge).",
+        "href": "assets/coverage/cyber-daily-media-report-2026-12.webp"
+      },
+      "related": [
+        {
+          "label": "Related media feature",
+          "url": "case-studies/ai-encryption-2026/#cyber-daily"
+        }
+      ]
+    },
+    {
+      "id": "targeted-news-service-cyber-preparedness-2026",
+      "title": "Central Queensland University: Australia's Cyberattack Wave Highlights Urgent Need to Future-proof Digital Security",
+      "publisher": "Targeted News Service (US) · Media release republication",
+      "url": "https://targetednews.com/pr_disp.php?pr_id=9919753",
+      "summary": "US news service distribution of CQUniversity’s cybersecurity preparedness media release.",
+      "dateLabel": "14 December 2026",
+      "sortDate": "2026-12-14",
+      "longSummary": "The US-based Targeted News Service distributed CQUniversity’s media release on my recommendations to strengthen Australia’s cybersecurity preparedness. The release highlights the need to strengthen fundamental data protection controls and prepare critical digital infrastructure for emerging AI-enabled threats. The pickup is a republication of the institutional release, not a separate interview.",
+      "topics": [
+        "Cybersecurity",
+        "Artificial intelligence"
+      ],
+      "screenshot": {
+        "src": "assets/coverage/targeted-news-service-media-report-2026-12.webp",
+        "alt": "Media monitoring report clipping identifying Targeted News Service (US) republication of CQUniversity's cybersecurity release on 14 December 2026",
+        "width": 1072,
+        "height": 254,
+        "credit": "Media monitoring report excerpt: Targeted News Service, 14 December 2026 (select to enlarge).",
+        "href": "assets/coverage/targeted-news-service-media-report-2026-12.webp"
+      }
+    },
+    {
       "id": "madar-al-saa-jordan-quantum-2026",
       "title": "Jordan prepares for Q-Day, with the banking sector at the forefront",
       "originalTitle": {
