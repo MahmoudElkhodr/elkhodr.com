@@ -161,6 +161,36 @@
   ],
   "coverage": [
     {
+      "id": "bbc-arabic-ai-wearables-2026",
+      "title": "AI-assisted wearables and the future of personal digital assistants",
+      "summary": "Arabic-language television commentary on AI-assisted wearables and the future of technology as a personal assistant.",
+      "longSummary": "BBC News Arabic interviewed me for a television report examining how AI-assisted wearable devices could change the way people interact with technology, including the emergence of AI as a personal assistant. An excerpt aired during its evening news coverage.",
+      "publisher": "BBC News Arabic · Television interview",
+      "dateLabel": "30 December 2026",
+      "sortDate": "2026-12-30",
+      "topics": [
+        "Artificial intelligence",
+        "Internet of Things"
+      ],
+      "printNote": "Arabic-language television broadcast; screen-recorded excerpt.",
+      "television": true,
+      "screenshot": {
+        "src": "assets/coverage/bbc-arabic-2026-12-30.jpg",
+        "alt": "Dr Mahmoud Elkhodr speaking on BBC News Arabic television on 30 December 2026",
+        "credit": "Broadcast still: BBC News Arabic, 30 December 2026 (select to enlarge).",
+        "width": 848,
+        "height": 388,
+        "href": "https://elkhodr.com/assets/coverage/bbc-arabic-2026-12-30.jpg"
+      },
+      "videoExcerpt": {
+        "src": "assets/video/bbc-arabic-2026-12-30.mp4",
+        "poster": "assets/coverage/bbc-arabic-2026-12-30.jpg",
+        "width": 848,
+        "height": 388,
+        "duration": "approximately 37 seconds"
+      }
+    },
+    {
       "id": "dailyai-national-cabinet-cyber-taskforce-2026",
       "title": "Guest op-ed: Five cyber decisions Australia’s leaders should make now",
       "publisher": "DailyAI · Guest op-ed",

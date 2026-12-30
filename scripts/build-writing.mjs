@@ -128,11 +128,12 @@ const figureMarkup = (ph, cls) => {
   const media = ph.href ? `<a href="${escape(ph.href)}" target="_blank" rel="noopener noreferrer">${img}<span class="sr-only"> (opens in a new tab)</span></a>` : img;
   return `<figure class="${cls}">${media}<figcaption>${escape(ph.credit)}</figcaption></figure>`;
 };
+const videoExcerptMarkup = item => item.videoExcerpt ? `<div style="max-width:760px;margin:12px 0"><video controls preload="none" playsinline poster="${escape(item.videoExcerpt.poster)}" width="${item.videoExcerpt.width}" height="${item.videoExcerpt.height}" style="display:block;width:100%;height:auto;background:#000" aria-label="BBC News Arabic: television interview excerpt"><source src="${escape(item.videoExcerpt.src)}" type="video/mp4">Your browser does not support video playback.</video><p class="broadcast-meta">Broadcast excerpt · ${escape(item.videoExcerpt.duration)} · BBC News Arabic</p></div>` : '';
 const photoMarkup = item => (item.photo ? figureMarkup(item.photo, 'hub-photo') : '') + (item.screenshot ? figureMarkup(item.screenshot, 'hub-photo hub-screenshot') : '');
 function entryMarkup(item) {
   const anchor = catalogue.articles.includes(item) ? `entry-${item.id}` : `media-${item.id}`;
   if (item.longSummary || item.body) {
-    return `<article class="hub-entry" id="${escape(anchor)}"><time>${dateText(item)}</time><div><span class="hub-kicker"><b>${escape(kicker(item))}</b></span><h3>${itemTitle(item)}</h3><p>${escape(item.longSummary || item.summary)}</p>${photoMarkup(item)}${linksRow(item)}${extraCoverage(item)}</div></article>`;
+    return `<article class="hub-entry" id="${escape(anchor)}"><time>${dateText(item)}</time><div><span class="hub-kicker"><b>${escape(kicker(item))}</b></span><h3>${itemTitle(item)}</h3><p>${escape(item.longSummary || item.summary)}</p>${videoExcerptMarkup(item)}${photoMarkup(item)}${linksRow(item)}${extraCoverage(item)}</div></article>`;
   }
   return `<article class="hub-compact" id="${escape(anchor)}"><time>${dateText(item)}</time><div><span class="hub-kicker"><b>${escape(kicker(item))}</b></span><h3>${itemTitle(item)}</h3><p>${escape(item.summary)}</p>${item.doi ? `<div class="hub-links">${external(item.doi,'DOI','text-link')}</div>` : ''}${extraCoverage(item)}</div></article>`;
 }
@@ -231,7 +232,8 @@ const hub = `<main id="main">
 outputs.set('media.html', renderPage({TITLE:'Writing &amp; Media | Dr Mahmoud Elkhodr',DESCRIPTION:'Articles, explainers and commentary by Dr Mahmoud Elkhodr on cybersecurity, privacy, blockchain and AI in education, plus interviews and media coverage.',CANONICAL:`${site}/media.html`,OG_TYPE:'website',ROOT:'',HEAD:jsonLd({'@context':'https://schema.org','@type':'CollectionPage',name:'Writing & Media',url:`${site}/media.html`,mainEntity:{'@type':'ItemList',itemListElement:articles.map((item,i)=>({'@type':'ListItem',position:i+1,name:item.title,url:absoluteUrl(item)}))}}),BODY_CLASS:'writing-hub',CONTENT:hub}));
 
 const radioCards = broadcasts.filter(b=>b.type==='audio').map(broadcastCard).join('\n');
-const tvCards = broadcasts.filter(b=>b.type==='youtube').map(broadcastCard).join('\n');
+const televisionStillCard = item => `<article class="broadcast-card" id="broadcast-${escape(item.id)}"><div class="broadcast-label">${escape(item.publisher)}</div>${item.videoExcerpt ? videoExcerptMarkup(item) : figureMarkup(item.screenshot, 'hub-photo hub-screenshot')}<h3>${escape(item.title)}</h3><p>${escape(item.summary)}</p><div class="broadcast-meta">${escape(item.dateLabel)}</div><a class="text-link" href="media.html#media-${escape(item.id)}">View media entry <span aria-hidden="true">→</span></a></article>`;
+const tvCards = [...coverage.filter(item=>item.television && item.screenshot).map(televisionStillCard), ...broadcasts.filter(b=>b.type==='youtube').map(broadcastCard)].join('\n');
 const printEntries = coverage.filter(item=>item.interview).map(entryMarkup).join('');
 const interviewsBody = `<main id="main">
 <header class="writing-intro w"><a class="back-link" href="media.html"><span aria-hidden="true">←</span> Writing &amp; Media</a><h1>Interviews</h1><p>Radio, television and print interviews on cybersecurity, major technology outages and AI in education.</p><p class="hub-enquiries">Journalists and producers: <a href="contact.html">Media enquiries</a></p></header>
